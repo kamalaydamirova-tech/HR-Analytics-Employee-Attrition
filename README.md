@@ -16,7 +16,6 @@ Project Objectives
 
 Tools & Technologies
 - Microsoft Excel
-- Tableau
 Project Scope
 This project includes data analysis, data visualization, and the development of an HR analytics dashboard.
 Author
