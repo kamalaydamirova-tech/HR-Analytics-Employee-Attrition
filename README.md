@@ -23,6 +23,10 @@ Tools & Technologies
 - Factors influencing employee attrition
 
 ## Dashboard
+
+## Project File
+
+[Download Excel Analysis](HR_Analitika_AZ_Sadə-1.xlsx)
 An interactive Excel dashboard was developed to visualize key HR metrics and analytical findings.
 Author
 HR Analytics Portfolio Project
