@@ -16,8 +16,14 @@ Project Objectives
 
 Tools & Technologies
 - Microsoft Excel
-Project Scope
-This project includes data analysis, data visualization, and the development of an HR analytics dashboard.
+## Key Analyses
+- Employee attrition overview
+- Job satisfaction analysis
+- Salary level analysis
+- Factors influencing employee attrition
+
+## Dashboard
+An interactive Excel dashboard was developed to visualize key HR metrics and analytical findings.
 Author
 HR Analytics Portfolio Project
 
