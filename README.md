@@ -21,3 +21,8 @@ Project Scope
 This project includes data analysis, data visualization, and the development of an HR analytics dashboard.
 Author
 HR Analytics Portfolio Project
+
+
+## Dashboard Preview
+
+![HR Analytics Dashboard](Screenshot_2026-12-09-00-10-48-901_cn.wps.moffice_eng.jpg)
